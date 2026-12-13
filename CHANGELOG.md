@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.10.2](https://github.com/ldonnez/memo-web/compare/v0.10.1...v0.10.2) (2026-12-13)
+
+
+### Miscellaneous Chores
+
+* **main:** update dependencies ([4bb9058](https://github.com/ldonnez/memo-web/commit/4bb905820ba4e2693a693d8eb0765b4fa9a0d82a))
+
 ## [0.10.1](https://github.com/ldonnez/memo-web/compare/v0.10.0...v0.10.1) (2026-11-27)
 
 
