@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.10.3](https://github.com/ldonnez/memo-web/compare/v0.10.2...v0.10.3) (2026-12-14)
+
+
+### Miscellaneous Chores
+
+* prepare release 0.10.3 ([766bc03](https://github.com/ldonnez/memo-web/commit/766bc03669a4353942c07b533a091f7a8fd22c6b))
+
 ## [0.10.2](https://github.com/ldonnez/memo-web/compare/v0.10.1...v0.10.2) (2026-12-13)
 
 
