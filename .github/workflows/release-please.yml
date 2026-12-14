@@ -12,6 +12,11 @@ on:
         description: Version to release (without the v prefix)
         required: true
         type: string
+      commit_message:
+        description: Commit message for the manual release
+        required: true
+        default: 'chore: prepare release'
+        type: string
 
 permissions:
   contents: write
@@ -45,6 +50,7 @@ jobs:
       - name: Create Release-As commit
         env:
           VERSION: ${{ inputs.version }}
+          COMMIT_MESSAGE: ${{ inputs.commit_message }}
         run: |
           current=$(jq -r '."."' .release-please-manifest.json)
 
@@ -60,7 +66,7 @@ jobs:
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit --allow-empty -m "chore: prepare release $VERSION" -m "Release-As: $VERSION"
+          git commit --allow-empty -m "$COMMIT_MESSAGE" -m "Release-As: $VERSION"
           git push origin HEAD:main
 
   release-please:
