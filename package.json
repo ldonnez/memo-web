@@ -38,10 +38,10 @@
     "@codemirror/view": "^6.44.3",
     "@fig/lezer-bash": "^1.2.5",
     "@lezer/highlight": "^1.2.5",
-    "dompurify": "^3.5.1",
-    "highlight.js": "^11.12.0",
-    "marked": "^18.4.1",
+    "dompurify": "^3.5.2",
+    "highlight.js": "^11.13.0",
+    "marked": "^18.4.2",
     "openpgp": "^6.3.3",
-    "prettier": "^3.10.2"
+    "prettier": "^3.10.3"
   }
 }
