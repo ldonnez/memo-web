@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.10.4](https://github.com/ldonnez/memo-web/compare/v0.10.3...v0.10.4) (2026-12-24)
+
+
+### Miscellaneous Chores
+
+* update deps ([7ca7de0](https://github.com/ldonnez/memo-web/commit/7ca7de0c2ccc20fc278806df64f3dceaafeb5b4c))
+
 ## [0.10.3](https://github.com/ldonnez/memo-web/compare/v0.10.2...v0.10.3) (2026-12-14)
 
 
